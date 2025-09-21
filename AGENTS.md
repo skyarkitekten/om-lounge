@@ -132,6 +132,15 @@ ERROR:
 - **Changes:** Propose updates via normal change control.
 - **Questions:** Ask **targeted** clarifying questions only when critical.
 
+## 12) **Project Structure**
+
+- Root: `/`
+- Web: `/web/`
+
 ---
 
 _Last Updated: September 21, 2025 • Version: 1.1_
+
+```
+
+```

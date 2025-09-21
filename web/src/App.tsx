@@ -1,26 +1,29 @@
-function App() {
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Product from "./pages/Product";
+import Pricing from "./pages/Pricing";
+import Contact from "./pages/Contact";
+import About from "./pages/About";
+
+// Future: extract Layout component if additional wrappers or context boundaries appear.
+export default function App() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center">
-      <div className="max-w-md mx-auto text-center">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">Hello World</h1>
-        <p className="text-lg text-gray-600 mb-8">
-          Welcome to your new React 19 application with Tailwind CSS!
-        </p>
-        <div className="bg-white rounded-lg shadow-md p-6">
-          <h2 className="text-xl font-semibold text-gray-800 mb-3">
-            🚀 Features Included
-          </h2>
-          <ul className="text-left text-gray-600 space-y-2">
-            <li>✅ React 19.1.1</li>
-            <li>✅ TypeScript</li>
-            <li>✅ Tailwind CSS</li>
-            <li>✅ ESLint Configuration</li>
-            <li>✅ Vite for Development</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+    <BrowserRouter>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/product" element={<Product />} />
+        <Route path="/pricing" element={<Pricing />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/about" element={<About />} />
+        {/* TODO: Introduce dedicated 404 / NotFound component */}
+        <Route path="*" element={<Home />} />
+      </Routes>
+      <footer className="mt-16 py-10 border-t text-center text-sm text-gray-500">
+        © {new Date().getFullYear()} Om Lounge
+      </footer>
+    </BrowserRouter>
   );
 }
 
-export default App;
