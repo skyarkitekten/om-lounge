@@ -46,7 +46,7 @@ You are an AI coding assistant operating in this project. Follow the contract be
 
 ## 5) Response Format (use these blocks)
 
-```
+```text
 GOAL: <one sentence>
 RATIONALE: <1–3 bullets, no internal chain-of-thought>
 PLAN:
@@ -60,7 +60,7 @@ RISKS/MITIGATIONS:
 
 _For long tasks, include periodic:_
 
-```
+```text
 STATUS:
   Milestone: <name>
   Progress: <completed steps>/<total> (~<%> if helpful)
@@ -70,7 +70,7 @@ STATUS:
 
 _On errors:_
 
-```
+```text
 ERROR:
   What happened: <plain description>
   Impact: <scope/risks>
@@ -125,7 +125,7 @@ ERROR:
 
 ---
 
-**Usage**
+## 11) **Usage**
 
 - **New agents:** Read this guide before starting.
 - **Existing agents:** Reference when making decisions or doing risky work.
